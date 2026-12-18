@@ -35,7 +35,10 @@ Workflow Parameters
 +----------------------------+------------------------------------------------+
 | input_shot / input_run     | Input shot and run numbers.                    |
 +----------------------------+------------------------------------------------+
-| output_user_or_path        | Output path or username (`$USER` if default).  |
+| output_user_or_path        | Output path or username (`$USER` if default),  |
+|                            | or the URI of the output data entry, e.g.      |
+|                            | `imas:hdf5?path=/scratch/out` (then the output |
+|                            | database, backend and run are not used).       |
 +----------------------------+------------------------------------------------+
 | output_database            | Output database (defaults to input database).  |
 +----------------------------+------------------------------------------------+
@@ -49,6 +52,12 @@ Workflow Parameters
 +----------------------------+------------------------------------------------+
 | single_time_slice (0/1)    | Run single time slice or full evolution.       |
 +----------------------------+------------------------------------------------+
+
+The output data entry must differ from the input one: the workflow resolves both
+entries as the Access Layer does (user or path, database, shot, run, DD major
+version, symbolic links included) and stops with an error naming both when they
+are the same; change ``output_user_or_path``, ``output_database`` or ``run_out``
+in that case.
 
 GUI Functions
 -------------

@@ -4,19 +4,15 @@
   "vacuum_toroidal_field/r0": 6.26689965544739,
   "vacuum_toroidal_field/b0": [
    -5.247761897934811,
-   -5.247756238792089,
    -5.247756238792089
   ],
   "source[0]/identifier/index": 3,
-  "source[0]/global_quantities[0]/power": 19986086.716531564,
-  "source[0]/global_quantities[0]/electrons/power": 19986086.716531564,
-  "source[0]/global_quantities[0]/current_parallel": -452418.29541935836,
-  "source[0]/global_quantities[1]/power": 19986101.460902773,
-  "source[0]/global_quantities[1]/electrons/power": 19986101.460902773,
-  "source[0]/global_quantities[1]/current_parallel": -452345.80128274846,
-  "source[0]/global_quantities[2]/power": 19986101.460902773,
-  "source[0]/global_quantities[2]/electrons/power": 19986101.460902773,
-  "source[0]/global_quantities[2]/current_parallel": -452345.80128274846,
+  "source[0]/global_quantities[0]/power": 19986095.22308802,
+  "source[0]/global_quantities[0]/electrons/power": 19986095.22308802,
+  "source[0]/global_quantities[0]/current_parallel": -452370.98368241475,
+  "source[0]/global_quantities[1]/power": 19986070.402796976,
+  "source[0]/global_quantities[1]/electrons/power": 19986070.402796976,
+  "source[0]/global_quantities[1]/current_parallel": -452296.288527833,
   "source[0]/profiles_1d[0]/grid/rho_tor_norm": {
    "summary": {
     "shape": [
@@ -24,7 +20,7 @@
     ],
     "min": 0.0,
     "max": 1.0,
-    "mean": 0.4692285568862195,
+    "mean": 0.4692285568862194,
     "rms": 0.5469686109951827
    }
   },
@@ -77,10 +73,10 @@
     "shape": [
      300
     ],
-    "min": -6.7065266776925e-11,
-    "max": 471797.2562647214,
-    "mean": 30530.21550305692,
-    "rms": 67543.26356131301
+    "min": -1.1922714093675554e-10,
+    "max": 471752.8905268876,
+    "mean": 30529.7641361945,
+    "rms": 67538.01286353834
    }
   },
   "source[0]/profiles_1d[0]/j_parallel": {
@@ -88,10 +84,10 @@
     "shape": [
      300
     ],
-    "min": -653108.5653550511,
-    "max": 1.5477109606858215e-05,
-    "mean": -33305.89647089121,
-    "rms": 84350.94833307141
+    "min": -652875.121569769,
+    "max": 1.5459462634744565e-05,
+    "mean": -33301.975349306624,
+    "rms": 84334.17104824736
    }
   },
   "source[0]/profiles_1d[0]/ion[0]/element[0]/a": 1.0,
@@ -178,10 +174,10 @@
     "shape": [
      300
     ],
-    "min": -4.473625853501595e-11,
-    "max": 463882.9617554626,
-    "mean": 30467.378853886257,
-    "rms": 67453.67503447892
+    "min": -5.346907784837631e-11,
+    "max": 463604.2798161749,
+    "mean": 30466.773547658093,
+    "rms": 67449.66612587891
    }
   },
   "source[0]/profiles_1d[1]/j_parallel": {
@@ -189,10 +185,10 @@
     "shape": [
      300
     ],
-    "min": -637803.0787909843,
-    "max": 1.560972352779855e-05,
-    "mean": -33196.08199618595,
-    "rms": 84059.51990755745
+    "min": -637284.6173752826,
+    "max": 1.5592363455334106e-05,
+    "mean": -33191.931843367056,
+    "rms": 84044.33164685956
    }
   },
   "source[0]/profiles_1d[1]/ion[0]/element[0]/a": 1.0,
@@ -219,117 +215,13 @@
   "source[0]/profiles_1d[1]/ion[7]/element[0]/a": 183.84,
   "source[0]/profiles_1d[1]/ion[7]/element[0]/z_n": 74.0,
   "source[0]/profiles_1d[1]/ion[7]/z_ion": 74.0,
-  "source[0]/profiles_1d[2]/grid/rho_tor_norm": {
-   "summary": {
-    "shape": [
-     300
-    ],
-    "min": 0.0,
-    "max": 1.0,
-    "mean": 0.46922927402437475,
-    "rms": 0.5469830515083272
-   }
-  },
-  "source[0]/profiles_1d[2]/grid/rho_tor": {
-   "summary": {
-    "shape": [
-     300
-    ],
-    "min": 0.0,
-    "max": 2.7682194139051544,
-    "mean": 1.2989295859268957,
-    "rms": 1.5141691022624344
-   }
-  },
-  "source[0]/profiles_1d[2]/grid/psi": {
-   "summary": {
-    "shape": [
-     300
-    ],
-    "min": -102.14596165824777,
-    "max": -18.31531370760501,
-    "mean": -50.60093826835896,
-    "rms": 57.31858415982935
-   }
-  },
-  "source[0]/profiles_1d[2]/grid/volume": {
-   "summary": {
-    "shape": [
-     300
-    ],
-    "min": 0.0,
-    "max": 843.02347139719,
-    "mean": 268.2960805704613,
-    "rms": 363.77748508162097
-   }
-  },
-  "source[0]/profiles_1d[2]/grid/area": {
-   "summary": {
-    "shape": [
-     300
-    ],
-    "min": 0.0,
-    "max": 22.364484837913785,
-    "mean": 6.915703781466902,
-    "rms": 9.446700900111852
-   }
-  },
-  "source[0]/profiles_1d[2]/electrons/energy": {
-   "summary": {
-    "shape": [
-     300
-    ],
-    "min": -4.473625853501595e-11,
-    "max": 463882.9617554626,
-    "mean": 30467.378853886257,
-    "rms": 67453.67503447892
-   }
-  },
-  "source[0]/profiles_1d[2]/j_parallel": {
-   "summary": {
-    "shape": [
-     300
-    ],
-    "min": -637803.0787909843,
-    "max": 1.560972352779855e-05,
-    "mean": -33196.08199618595,
-    "rms": 84059.51990755745
-   }
-  },
-  "source[0]/profiles_1d[2]/ion[0]/element[0]/a": 1.0,
-  "source[0]/profiles_1d[2]/ion[0]/element[0]/z_n": 1.0,
-  "source[0]/profiles_1d[2]/ion[0]/z_ion": 1.0,
-  "source[0]/profiles_1d[2]/ion[1]/element[0]/a": 2.0,
-  "source[0]/profiles_1d[2]/ion[1]/element[0]/z_n": 1.0,
-  "source[0]/profiles_1d[2]/ion[1]/z_ion": 1.0,
-  "source[0]/profiles_1d[2]/ion[2]/element[0]/a": 3.0,
-  "source[0]/profiles_1d[2]/ion[2]/element[0]/z_n": 1.0,
-  "source[0]/profiles_1d[2]/ion[2]/z_ion": 1.0,
-  "source[0]/profiles_1d[2]/ion[3]/element[0]/a": 3.0,
-  "source[0]/profiles_1d[2]/ion[3]/element[0]/z_n": 2.0,
-  "source[0]/profiles_1d[2]/ion[3]/z_ion": 2.0,
-  "source[0]/profiles_1d[2]/ion[4]/element[0]/a": 4.0,
-  "source[0]/profiles_1d[2]/ion[4]/element[0]/z_n": 2.0,
-  "source[0]/profiles_1d[2]/ion[4]/z_ion": 2.0,
-  "source[0]/profiles_1d[2]/ion[5]/element[0]/a": 9.01,
-  "source[0]/profiles_1d[2]/ion[5]/element[0]/z_n": 4.0,
-  "source[0]/profiles_1d[2]/ion[5]/z_ion": 4.0,
-  "source[0]/profiles_1d[2]/ion[6]/element[0]/a": 16.0,
-  "source[0]/profiles_1d[2]/ion[6]/element[0]/z_n": 8.0,
-  "source[0]/profiles_1d[2]/ion[6]/z_ion": 8.0,
-  "source[0]/profiles_1d[2]/ion[7]/element[0]/a": 183.84,
-  "source[0]/profiles_1d[2]/ion[7]/element[0]/z_n": 74.0,
-  "source[0]/profiles_1d[2]/ion[7]/z_ion": 74.0,
   "source[1]/identifier/index": 5,
-  "source[1]/global_quantities[0]/power": 19979479.14559739,
-  "source[1]/global_quantities[0]/total_ion_power": 10850279.996257808,
-  "source[1]/global_quantities[0]/electrons/power": 9129199.149339583,
-  "source[1]/global_quantities[1]/power": 20182456.104847264,
-  "source[1]/global_quantities[1]/total_ion_power": 11348274.206827277,
-  "source[1]/global_quantities[1]/electrons/power": 8834181.898019986,
-  "source[1]/global_quantities[2]/power": 20194815.306530483,
-  "source[1]/global_quantities[2]/total_ion_power": 11371573.19256198,
-  "source[1]/global_quantities[2]/electrons/power": 8823242.113968505,
+  "source[1]/global_quantities[0]/power": 19979479.143851962,
+  "source[1]/global_quantities[0]/total_ion_power": 10850279.996878464,
+  "source[1]/global_quantities[0]/electrons/power": 9129199.146973498,
+  "source[1]/global_quantities[1]/power": 20182456.103136536,
+  "source[1]/global_quantities[1]/total_ion_power": 11348274.203104662,
+  "source[1]/global_quantities[1]/electrons/power": 8834181.900031874,
   "source[1]/profiles_1d[0]/grid/rho_tor_norm": {
    "summary": {
     "shape": [
@@ -337,7 +229,7 @@
     ],
     "min": 0.0,
     "max": 1.0,
-    "mean": 0.4692285568862195,
+    "mean": 0.4692285568862194,
     "rms": 0.5469686109951827
    }
   },
@@ -390,10 +282,10 @@
     "shape": [
      300
     ],
-    "min": 63.81634553742437,
-    "max": 60812.62875559526,
-    "mean": 22873.829315855994,
-    "rms": 30595.52911596317
+    "min": 63.81634557918977,
+    "max": 60812.62882759948,
+    "mean": 22873.829310918085,
+    "rms": 30595.529110285577
    }
   },
   "source[1]/profiles_1d[0]/ion[0]/element[0]/a": 1.0,
@@ -407,10 +299,10 @@
     "shape": [
      300
     ],
-    "min": 6.980720333586058,
-    "max": 219766.44115087306,
-    "mean": 33351.67642116756,
-    "rms": 73152.36691738952
+    "min": 6.980720366423302,
+    "max": 219766.44114784244,
+    "mean": 33351.67642122238,
+    "rms": 73152.36691588735
    }
   },
   "source[1]/profiles_1d[0]/ion[2]/element[0]/a": 3.0,
@@ -421,10 +313,10 @@
     "shape": [
      300
     ],
-    "min": 6.9879173416261535,
-    "max": 219993.0167429872,
-    "mean": 33386.06145190091,
-    "rms": 73227.78580647043
+    "min": 6.9879173745695935,
+    "max": 219993.01673995366,
+    "mean": 33386.06145195578,
+    "rms": 73227.78580496674
    }
   },
   "source[1]/profiles_1d[0]/ion[3]/element[0]/a": 3.0,
@@ -435,10 +327,10 @@
     "shape": [
      300
     ],
-    "min": 0.6970382030694933,
-    "max": 21944.097158297318,
-    "mean": 3330.2283276078224,
-    "rms": 7304.402977034022
+    "min": 0.6970382063553509,
+    "max": 21944.097157994715,
+    "mean": 3330.228327613295,
+    "rms": 7304.40297688403
    }
   },
   "source[1]/profiles_1d[0]/ion[4]/element[0]/a": 4.0,
@@ -449,10 +341,10 @@
     "shape": [
      300
     ],
-    "min": 0.04553981898259124,
-    "max": 1433.6806905586907,
-    "mean": 217.5748682664581,
-    "rms": 477.2208867236738
+    "min": 0.045539819196951103,
+    "max": 1433.6806905389208,
+    "mean": 217.5748682668156,
+    "rms": 477.22088671387434
    }
   },
   "source[1]/profiles_1d[0]/ion[5]/element[0]/a": 9.01,
@@ -463,10 +355,10 @@
     "shape": [
      300
     ],
-    "min": 0.238144148576709,
-    "max": 7497.233739919258,
-    "mean": 1137.777507968048,
-    "rms": 2495.560243574646
+    "min": 0.23814414970055575,
+    "max": 7497.233739815866,
+    "mean": 1137.7775079699177,
+    "rms": 2495.5602435234005
    }
   },
   "source[1]/profiles_1d[0]/ion[6]/element[0]/a": 16.0,
@@ -477,10 +369,10 @@
     "shape": [
      300
     ],
-    "min": 0.0023814414857792846,
-    "max": 74.97233739919253,
-    "mean": 11.37777507968048,
-    "rms": 24.95560243574646
+    "min": 0.002381441496997201,
+    "max": 74.97233739815867,
+    "mean": 11.377775079699179,
+    "rms": 24.95560243523401
    }
   },
   "source[1]/profiles_1d[0]/ion[7]/element[0]/a": 183.84,
@@ -546,10 +438,10 @@
     "shape": [
      300
     ],
-    "min": 62.67909141645969,
-    "max": 55714.47874980721,
-    "mean": 21216.840257993004,
-    "rms": 27763.59754423561
+    "min": 62.67909142920111,
+    "max": 55714.47870695977,
+    "mean": 21216.84029979947,
+    "rms": 27763.597615049974
    }
   },
   "source[1]/profiles_1d[1]/ion[0]/element[0]/a": 1.0,
@@ -563,10 +455,10 @@
     "shape": [
      300
     ],
-    "min": 5.090361222717741,
-    "max": 179071.7441653513,
-    "mean": 30898.157716794543,
-    "rms": 63248.26868482349
+    "min": 5.090361224974828,
+    "max": 179071.74435071967,
+    "mean": 30898.15771923721,
+    "rms": 63248.26870350805
    }
   },
   "source[1]/profiles_1d[1]/ion[2]/element[0]/a": 3.0,
@@ -577,10 +469,10 @@
     "shape": [
      300
     ],
-    "min": 5.09560930153305,
-    "max": 179256.3641931077,
-    "mean": 30930.0132100321,
-    "rms": 63313.476611258564
+    "min": 5.095609303801329,
+    "max": 179256.36437866717,
+    "mean": 30930.01321247728,
+    "rms": 63313.47662996241
    }
   },
   "source[1]/profiles_1d[1]/ion[3]/element[0]/a": 3.0,
@@ -591,10 +483,10 @@
     "shape": [
      300
     ],
-    "min": 0.5082822502703361,
-    "max": 17880.654260458807,
-    "mean": 3085.2398182316356,
-    "rms": 6315.45993030404
+    "min": 0.5082822504958817,
+    "max": 17880.654278968184,
+    "mean": 3085.239818475541,
+    "rms": 6315.4599321697315
    }
   },
   "source[1]/profiles_1d[1]/ion[4]/element[0]/a": 4.0,
@@ -605,10 +497,10 @@
     "shape": [
      300
     ],
-    "min": 0.03320776618451559,
-    "max": 1168.2024811890178,
-    "mean": 201.56895593533324,
-    "rms": 412.60995559575736
+    "min": 0.033207766199431984,
+    "max": 1168.202482398297,
+    "mean": 201.56895595126832,
+    "rms": 412.609955717649
    }
   },
   "source[1]/profiles_1d[1]/ion[5]/element[0]/a": 9.01,
@@ -619,10 +511,10 @@
     "shape": [
      300
     ],
-    "min": 0.17365539391386065,
-    "max": 6108.952373219645,
-    "mean": 1054.076815925989,
-    "rms": 2157.6863669089507
+    "min": 0.17365539399177674,
+    "max": 6108.952379543402,
+    "mean": 1054.0768160093196,
+    "rms": 2157.686367546367
    }
   },
   "source[1]/profiles_1d[1]/ion[6]/element[0]/a": 16.0,
@@ -633,174 +525,17 @@
     "shape": [
      300
     ],
-    "min": 0.0017365539391509446,
-    "max": 61.08952373219647,
-    "mean": 10.540768159259894,
-    "rms": 21.576863669089516
+    "min": 0.0017365539399239527,
+    "max": 61.089523795434005,
+    "mean": 10.540768160093197,
+    "rms": 21.576863675463674
    }
   },
   "source[1]/profiles_1d[1]/ion[7]/element[0]/a": 183.84,
   "source[1]/profiles_1d[1]/ion[7]/element[0]/z_n": 74.0,
   "source[1]/profiles_1d[1]/ion[7]/z_ion": 74.0,
-  "source[1]/profiles_1d[2]/grid/rho_tor_norm": {
-   "summary": {
-    "shape": [
-     300
-    ],
-    "min": 0.0,
-    "max": 1.0,
-    "mean": 0.46922927402437475,
-    "rms": 0.5469830515083272
-   }
-  },
-  "source[1]/profiles_1d[2]/grid/rho_tor": {
-   "summary": {
-    "shape": [
-     300
-    ],
-    "min": 0.0,
-    "max": 2.7682194139051544,
-    "mean": 1.2989295859268957,
-    "rms": 1.5141691022624344
-   }
-  },
-  "source[1]/profiles_1d[2]/grid/psi": {
-   "summary": {
-    "shape": [
-     300
-    ],
-    "min": -102.14596165824777,
-    "max": -18.31531370760501,
-    "mean": -50.60093826835896,
-    "rms": 57.31858415982935
-   }
-  },
-  "source[1]/profiles_1d[2]/grid/volume": {
-   "summary": {
-    "shape": [
-     300
-    ],
-    "min": 0.0,
-    "max": 843.02347139719,
-    "mean": 268.2960805704613,
-    "rms": 363.77748508162097
-   }
-  },
-  "source[1]/profiles_1d[2]/grid/area": {
-   "summary": {
-    "shape": [
-     300
-    ],
-    "min": 0.0,
-    "max": 22.364484837913785,
-    "mean": 6.915703781466902,
-    "rms": 9.446700900111852
-   }
-  },
-  "source[1]/profiles_1d[2]/electrons/energy": {
-   "summary": {
-    "shape": [
-     300
-    ],
-    "min": 62.66261434406212,
-    "max": 55280.103868776976,
-    "mean": 21084.30257722179,
-    "rms": 27525.535296920356
-   }
-  },
-  "source[1]/profiles_1d[2]/ion[0]/element[0]/a": 1.0,
-  "source[1]/profiles_1d[2]/ion[0]/element[0]/z_n": 1.0,
-  "source[1]/profiles_1d[2]/ion[0]/z_ion": 1.0,
-  "source[1]/profiles_1d[2]/ion[1]/element[0]/a": 2.0,
-  "source[1]/profiles_1d[2]/ion[1]/element[0]/z_n": 1.0,
-  "source[1]/profiles_1d[2]/ion[1]/z_ion": 1.0,
-  "source[1]/profiles_1d[2]/ion[1]/energy": {
-   "summary": {
-    "shape": [
-     300
-    ],
-    "min": 4.980225785547977,
-    "max": 171206.90263004432,
-    "mean": 30212.799192545855,
-    "rms": 61063.27607377363
-   }
-  },
-  "source[1]/profiles_1d[2]/ion[2]/element[0]/a": 3.0,
-  "source[1]/profiles_1d[2]/ion[2]/element[0]/z_n": 1.0,
-  "source[1]/profiles_1d[2]/ion[2]/z_ion": 1.0,
-  "source[1]/profiles_1d[2]/ion[2]/energy": {
-   "summary": {
-    "shape": [
-     300
-    ],
-    "min": 4.985362005283467,
-    "max": 171383.47218712888,
-    "mean": 30243.95833677287,
-    "rms": 61126.252013673504
-   }
-  },
-  "source[1]/profiles_1d[2]/ion[3]/element[0]/a": 3.0,
-  "source[1]/profiles_1d[2]/ion[3]/element[0]/z_n": 2.0,
-  "source[1]/profiles_1d[2]/ion[3]/z_ion": 2.0,
-  "source[1]/profiles_1d[2]/ion[3]/energy": {
-   "summary": {
-    "shape": [
-     300
-    ],
-    "min": 0.4995905235670597,
-    "max": 17174.59203769484,
-    "mean": 3030.7919393298625,
-    "rms": 6125.552410222484
-   }
-  },
-  "source[1]/profiles_1d[2]/ion[4]/element[0]/a": 4.0,
-  "source[1]/profiles_1d[2]/ion[4]/element[0]/z_n": 2.0,
-  "source[1]/profiles_1d[2]/ion[4]/z_ion": 2.0,
-  "source[1]/profiles_1d[2]/ion[4]/energy": {
-   "summary": {
-    "shape": [
-     300
-    ],
-    "min": 0.032449525018613,
-    "max": 1115.5282731007176,
-    "mean": 196.85673410976722,
-    "rms": 397.8683678171711
-   }
-  },
-  "source[1]/profiles_1d[2]/ion[5]/element[0]/a": 9.01,
-  "source[1]/profiles_1d[2]/ion[5]/element[0]/z_n": 4.0,
-  "source[1]/profiles_1d[2]/ion[5]/z_ion": 4.0,
-  "source[1]/profiles_1d[2]/ion[5]/energy": {
-   "summary": {
-    "shape": [
-     300
-    ],
-    "min": 0.1703032121598523,
-    "max": 5854.571000877759,
-    "mean": 1033.1533091877893,
-    "rms": 2088.112569226352
-   }
-  },
-  "source[1]/profiles_1d[2]/ion[6]/element[0]/a": 16.0,
-  "source[1]/profiles_1d[2]/ion[6]/element[0]/z_n": 8.0,
-  "source[1]/profiles_1d[2]/ion[6]/z_ion": 8.0,
-  "source[1]/profiles_1d[2]/ion[6]/energy": {
-   "summary": {
-    "shape": [
-     300
-    ],
-    "min": 0.0017030321216134922,
-    "max": 58.54571000877759,
-    "mean": 10.331533091877892,
-    "rms": 20.881125692263524
-   }
-  },
-  "source[1]/profiles_1d[2]/ion[7]/element[0]/a": 183.84,
-  "source[1]/profiles_1d[2]/ion[7]/element[0]/z_n": 74.0,
-  "source[1]/profiles_1d[2]/ion[7]/z_ion": 74.0,
   "time": [
    149.98919999999998,
-   153.70143,
    153.70143
   ]
  }
